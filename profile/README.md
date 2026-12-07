@@ -18,7 +18,7 @@
 
 **Dukovo is a new operating system that answers to you.** It runs on **Radix**, a new kernel written in Rust and built around capabilities: every program gets only what it is given, enforced by the kernel itself.
 
-Dukovo is in development and there is nothing to download yet. **Dukovo Server** comes first, as the 1.0.0 beta. The desktop follows in the 1.x releases.
+Dukovo is in development. **Dukovo Server** comes first, and its first alpha is [out now](https://github.com/dukovo-os/dukovo/releases/tag/v1.0.0-alpha.1). After 1.0, a free update ships every month with whatever is finished, and the desktop comes first.
 
 ## What makes it different
 
